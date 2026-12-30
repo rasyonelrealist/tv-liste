@@ -1,0 +1,32 @@
+name: M3U Guncelle
+
+on:
+  schedule:
+    # Her 6 saatte bir çalışır
+    - cron: '0 */6 * * *'
+  workflow_dispatch: # İstediğin zaman elle tetiklemek için
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Cek
+        uses: actions/checkout@v4
+
+      - name: Python Kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Betigi Calistir
+        run: python guncelle.py
+
+      - name: Degisikligi Kaydet
+        run: |
+          git config --global user.name "github-actions"
+          git config --global user.email "github-actions@github.com"
+          git add liste.m3u
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik M3U guncellemesi" && git push)
