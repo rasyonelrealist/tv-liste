@@ -1,6 +1,4 @@
 import json
-import ssl
-import urllib.request
 
 HABER_KELIMELERI = ("HABER", "NTV", "TV 100", "CNN", "24 TV", "TGRT")
 BELGESEL_KELIMELERI = ("BELGESEL", "DMAX", "TLC")
@@ -17,53 +15,36 @@ def grup_bul(isim: str) -> str:
     return "Ulusal"
 
 
-def link_calisiyor_mu(url: str) -> bool:
-    ctx = ssl.create_default_context()
-    ctx.check_hostname = False
-    ctx.verify_mode = ssl.CERT_NONE
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0",
-            "Referer": "https://www.google.com/",
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=8, context=ctx) as resp:
-            return resp.status in (200, 206, 301, 302)
-    except Exception:
-        return False
-
-
 def main():
     with open("kanallar.json", "r", encoding="utf-8") as f:
         kanallar = json.load(f)
 
     satirlar = ["#EXTM3U"]
-    calisan = 0
+    yazilan = 0
 
     for k in kanallar:
         isim = (k.get("isim") or k.get("name") or "").strip()
         url = (k.get("url") or "").strip()
         logo = (k.get("logo") or "").strip()
 
-        if not isim or not url:
+        # Tamamen boş satırı atla; url doluysa kontrol etmeden yaz
+        if not isim and not url:
+            continue
+        if not url:
             continue
 
-        if link_calisiyor_mu(url):
-            grup = k.get("group") or grup_bul(isim)
-            satirlar.append(
-                f'#EXTINF:-1 tvg-name="{isim}" tvg-logo="{logo}" group-title="{grup}",{isim}'
-            )
-            satirlar.append(url)
-            calisan += 1
-        else:
-            print(f"Atlandi / erisilemedi: {isim}")
+        etiket = isim or "İsimsiz Kanal"
+        grup = k.get("group") or grup_bul(etiket)
+        satirlar.append(
+            f'#EXTINF:-1 tvg-name="{etiket}" tvg-logo="{logo}" group-title="{grup}",{etiket}'
+        )
+        satirlar.append(url)
+        yazilan += 1
 
     with open("liste.m3u", "w", encoding="utf-8") as f:
         f.write("\n".join(satirlar) + "\n")
 
-    print(f"Toplam {calisan} kanal yazildi.")
+    print(f"Filtreleme yapılmadan {yazilan} kanal liste.m3u dosyasına yazıldı.")
 
 
 if __name__ == "__main__":
