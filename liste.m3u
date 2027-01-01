@@ -9,20 +9,12 @@ http://dygvideo.dygdigital.com/live/hls/startv4puhu?_1080p.m3u8
 https://tv8.daioncdn.net/tv8/tv8_1080p.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
 #EXTINF:-1 tvg-name="ATV" tvg-logo="https://i.ibb.co/n1SCYqN/atv.png" group-title="Ulusal",ATV
 https://trkvz.daioncdn.net/atv/atv_1080p.m3u8?e=1798885535&st=9iZdfqNS7ffEi_vG7edKgg&sid=91vz7b0kuio9&app=d1ce2d40-5256-4550-b02e-e73c185a314e&ce=3
-#EXTINF:-1 tvg-name="ATV YEDEK1" tvg-logo="https://i.ibb.co/n1SCYqN/atv.png" group-title="Yedek",ATV YEDEK1
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
 #EXTINF:-1 tvg-name="TRT 1" tvg-logo="https://i.ibb.co/d6c87Km/trt122.png" group-title="Ulusal",TRT 1
-https://trt.daioncdn.net/trt-1/master.m3u8?app=web
-#EXTINF:-1 tvg-name="TRT 1 YEDEK1" tvg-logo="https://i.ibb.co/d6c87Km/trt122.png" group-title="Yedek",TRT 1 YEDEK1
-https://tv-trt1-esdai.medya.trt.com.tr/master.m3u8
+https://tv-trt1-esdai.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="KANAL D" tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png" group-title="Ulusal",KANAL D
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
-#EXTINF:-1 tvg-name="KANAL D YEDEK1" tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png" group-title="Yedek",KANAL D YEDEK1
-https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web
 #EXTINF:-1 tvg-name="NOW TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/960px-NOW_TV_%28Turkey%29_wordmark-red.svg.png" group-title="Ulusal",NOW TV
-https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1798351491&st=uaPHyaq6KmufScIJ66xYxg
-#EXTINF:-1 tvg-name="NOW TV YEDEK1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/960px-NOW_TV_%28Turkey%29_wordmark-red.svg.png" group-title="Yedek",NOW TV YEDEK1
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_1080p.m3u8
 #EXTINF:-1 tvg-name="BEYAZ TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png" group-title="Ulusal",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 tvg-name="360 TV" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Ulusal",360 TV
