@@ -59,11 +59,7 @@
     "logo": "https://i.ibb.co/2qrg9QF/a2022.png",
     "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8"
   },
-  {
-    "isim": "HABERTÜRK",
-    "logo": "https://i.ibb.co/wdwm0fn/haberturk.png",
-    "url": "https://tv.ensonhaber.com/haberturk/haberturk_1080p.m3u8"
-  },
+  
   {
     "isim": "DMAX",
     "logo": "https://i.ibb.co/QQQR6VK/dmax.png",
@@ -78,6 +74,11 @@
     "isim": "TLC",
     "logo": "https://i.ibb.co/Z1vHy41/tlc.png",
     "url": "https://yayin2.canlitv.fun/live/tlc.stream/playlist.m3u8?hash=4f6a2dc9aef66346477a4c9a7c19ddc1"
+  },
+  {
+    "isim": "HABERTÜRK",
+    "logo": "https://i.ibb.co/wdwm0fn/haberturk.png",
+    "url": "https://tv.ensonhaber.com/haberturk/haberturk_1080p.m3u8"
   },
   {
     "isim": "NTV",
@@ -97,7 +98,7 @@
   {
     "isim": "CNN TURK",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png",
-    "url": "http://85.117.61.84/cnnturk/index.m3u8"
+    "url": "https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_3_750/playlist.m3u8?&live=true&app=com.cnnturk&st=6ld2ml5bJdYB-8KcN7-o_w&e=1798888298"
   },
   {
     "isim": "A HABER",
