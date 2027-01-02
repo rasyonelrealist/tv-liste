@@ -14,7 +14,7 @@ https://tv-trt1-esdai.medya.trt.com.tr/master_1080p.m3u8
 #EXTINF:-1 tvg-name="KANAL D" tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png" group-title="Ulusal",KANAL D
 https://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-name="NOW TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/NOW_TV_%28Turkey%29_wordmark-red.svg/960px-NOW_TV_%28Turkey%29_wordmark-red.svg.png" group-title="Ulusal",NOW TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1798934051&st=BLVUPwj8pSSbhAyjt-ko_Q
 #EXTINF:-1 tvg-name="BEYAZ TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/turkey/beyaz-tv-tr.png" group-title="Ulusal",BEYAZ TV
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8
 #EXTINF:-1 tvg-name="360 TV" tvg-logo="https://i.imgur.com/agn47sQ.png" group-title="Ulusal",360 TV
@@ -29,6 +29,8 @@ https://yayin2.canlitv.fun/live/dmax.stream/playlist.m3u8?hash=4f6a2dc9aef663464
 https://tv-trtbelgesel.medya.trt.com.tr/master_1080.m3u8
 #EXTINF:-1 tvg-name="TLC" tvg-logo="https://i.ibb.co/Z1vHy41/tlc.png" group-title="Belgesel",TLC
 https://yayin2.canlitv.fun/live/tlc.stream/playlist.m3u8?hash=4f6a2dc9aef66346477a4c9a7c19ddc1
+#EXTINF:-1 tvg-name="HABERTÜRK" tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="Haber",HABERTÜRK
+https://tv.ensonhaber.com/haberturk/haberturk_1080p.m3u8
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://i.ibb.co/gRR1zpm/ntv.png" group-title="Haber",NTV
 https://dogus.daioncdn.net/ntv/ntv_720p.m3u8
 #EXTINF:-1 tvg-name="TRT HABER" tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="Haber",TRT HABER
@@ -36,7 +38,7 @@ https://ensonhaber-live.ercdn.net/trthaber/trthaber.m3u8
 #EXTINF:-1 tvg-name="TV 100" tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Haber",TV 100
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
 #EXTINF:-1 tvg-name="CNN TURK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/CNN_T%C3%BCrk_logo.svg/960px-CNN_T%C3%BCrk_logo.svg.png" group-title="Haber",CNN TURK
-http://85.117.61.84/cnnturk/index.m3u8
+https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_3_750/playlist.m3u8?&live=true&app=com.cnnturk&st=6ld2ml5bJdYB-8KcN7-o_w&e=1798888298
 #EXTINF:-1 tvg-name="A HABER" tvg-logo="https://i.ibb.co/1X8nWHc/ahaber.png" group-title="Haber",A HABER
 https://trkvz-live.ercdn.net/ahaberhd/ahaberhd_720p.m3u8
 #EXTINF:-1 tvg-name="24 TV" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/a/a6/24_TV_logosu.png" group-title="Haber",24 TV
